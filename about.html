@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About · Ubagirova</title>
-  <meta name="description" content="About page for the SITE 1101 portfolio.">
+  <title>About · Ulkar Baghirova</title>
+  <meta name="description" content="Meet Ulkar Baghirova: an IT student at ADA University, online English and IELTS educator, and Brewlish Academy founder.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -12,7 +15,7 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="logo" href="index.html">Ubagirova</a>
+      <a class="logo" href="index.html">Ulkar Baghirova</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
@@ -24,33 +27,143 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" class="about-main">
     <div class="wrap">
-      <p class="meta">About</p>
-      <h1>A short introduction.</h1>
-      <p class="lede">This page is a starting point. Replace the notes below with your own background, interests, and what you want visitors to know.</p>
+      <div class="about-heading">
+        <p class="meta">A few pages from my story</p>
+        <h1>about <em>me</em></h1>
+      </div>
 
-      <section class="section panel">
-        <h2>Background</h2>
-        <p>I am a SITE 1101 student building this portfolio with HTML, CSS, and JavaScript. The site is a place to practice page structure, shared styling, and simple interaction.</p>
-      </section>
+      <div class="about-layout">
+        <aside class="planner" aria-label="Interactive notebook">
+          <div class="planner-paper">
+            <div class="paper-clip" aria-hidden="true">
+              <span class="clip-handle clip-handle--left"></span>
+              <span class="clip-handle clip-handle--right"></span>
+            </div>
+            <div class="planner-tabs" role="tablist" aria-label="Notebook pages">
+              <button class="planner-tab" id="notebook-tab-portrait" type="button" role="tab" aria-selected="true" aria-controls="notebook-page-portrait" tabindex="0">
+                <span class="planner-tab-number">01.</span>
+                <span class="planner-tab-name">Portrait</span>
+              </button>
+              <button class="planner-tab" id="notebook-tab-tech" type="button" role="tab" aria-selected="false" aria-controls="notebook-page-tech" tabindex="-1">
+                <span class="planner-tab-number">02.</span>
+                <span class="planner-tab-name">Tech Stack</span>
+              </button>
+              <button class="planner-tab" id="notebook-tab-milestones" type="button" role="tab" aria-selected="false" aria-controls="notebook-page-milestones" tabindex="-1">
+                <span class="planner-tab-number">03.</span>
+                <span class="planner-tab-name">Milestones</span>
+              </button>
+            </div>
+            <div class="planner-pages">
+              <section class="planner-page" id="notebook-page-portrait" role="tabpanel" aria-labelledby="notebook-tab-portrait" tabindex="0">
+                <figure class="portrait-frame">
+                  <img class="photo-asset portrait-image" data-image-fallback src="assets/images/notebook.jpg.jpeg" alt="Ulkar Baghirova in her notebook portrait">
+                  <figcaption>Ulkar Baghirova · Portrait</figcaption>
+                </figure>
+                <p class="handwritten">Hey there! :)</p>
+                <p class="planner-date">A LIFE IN NOTES&nbsp; · &nbsp;2026</p>
+              </section>
+              <section class="planner-page" id="notebook-page-tech" role="tabpanel" aria-labelledby="notebook-tab-tech" tabindex="0" hidden>
+                <p class="planner-date">02&nbsp; · &nbsp;TECH STACK</p>
+                <h2 class="planner-page-heading">Tools in practice</h2>
+                <p class="planner-page-script">A few things I’m learning and building with</p>
+                <ul class="notebook-notes">
+                  <li><span class="notebook-note-index">01</span><span><strong>Python &amp; C</strong><small>Programming foundations</small></span></li>
+                  <li><span class="notebook-note-index">02</span><span><strong>HTML / CSS / JavaScript</strong><small>Building for the web</small></span></li>
+                  <li><span class="notebook-note-index">03</span><span><strong>LEGO Mindstorms EV3</strong><small>Robotics &amp; line following</small></span></li>
+                  <li><span class="notebook-note-index">04</span><span><strong>English C1 / IELTS 7.5</strong><small>Language learning &amp; teaching</small></span></li>
+                </ul>
+              </section>
+              <section class="planner-page" id="notebook-page-milestones" role="tabpanel" aria-labelledby="notebook-tab-milestones" tabindex="0" hidden>
+                <p class="planner-date">03&nbsp; · &nbsp;MILESTONES</p>
+                <h2 class="planner-page-heading">A timeline in progress</h2>
+                <ol class="notebook-timeline">
+                  <li><time datetime="2023">2023</time><span>Online English Teaching</span></li>
+                  <li><time datetime="2025">2025</time><span>Brewlish Academy &amp; ADA University IT</span></li>
+                  <li><time datetime="2026">2026</time><span>SABAH.academy Entrepreneurship &amp; Hour of AI Lead</span></li>
+                </ol>
+              </section>
+            </div>
+          </div>
+        </aside>
 
-      <section class="section panel">
-        <h2>Currently learning</h2>
-        <p>Semantic HTML, a shared stylesheet, and a small script for the navigation menu. New pages can reuse the same header and footer.</p>
-      </section>
+        <article class="about-copy">
+          <p class="about-lede">I’m <strong>Ulkar Baghirova</strong>—a second-year Information Technology student at ADA University, an online English and IELTS educator, and the founder of Brewlish Academy.</p>
+          <p>I’m drawn to the ways thoughtful technology and supportive learning can open new possibilities. My days move between university, teaching, and building a learning community of my own.</p>
 
-      <section class="section panel">
-        <h2>Skills to highlight</h2>
-        <p class="note">Add the tools and topics you want to show, for example HTML, CSS, JavaScript, or anything else from class.</p>
-      </section>
+          <section class="honors" aria-labelledby="honors-title">
+            <p class="section-label">A proud first year</p>
+            <h2 id="honors-title">Recognized for the <em>work.</em></h2>
+            <p>My first year at ADA University included two honors that mean a lot to me:</p>
+            <div class="certificate-grid">
+              <article class="certificate-card">
+                <button class="certificate-trigger" type="button" data-certificate="deans-list" aria-haspopup="dialog" aria-controls="certificate-modal">
+                  <img class="photo-asset certificate-card-image" data-image-fallback src="assets/images/cert-dean.jpg.jpeg" alt="">
+                  <span class="certificate-label">Fall 2025</span>
+                  <span class="certificate-title">Dean's List of Distinction</span>
+                  <span class="certificate-issuer">ADA University</span>
+                  <span class="certificate-view-label">View certificate</span>
+                </button>
+              </article>
+              <article class="certificate-card certificate-card--second">
+                <button class="certificate-trigger" type="button" data-certificate="high-performance" aria-haspopup="dialog" aria-controls="certificate-modal">
+                  <img class="photo-asset certificate-card-image" data-image-fallback src="assets/images/cert-high.jpg.jpeg" alt="">
+                  <span class="certificate-label">Spring 2026</span>
+                  <span class="certificate-title">List of High Performance</span>
+                  <span class="certificate-issuer">ADA University</span>
+                  <span class="certificate-view-label">View certificate</span>
+                </button>
+              </article>
+              <article class="certificate-card certificate-card--entrepreneurship">
+                <button class="certificate-trigger" type="button" data-certificate="entrepreneurship" aria-haspopup="dialog" aria-controls="certificate-modal">
+                  <img class="photo-asset certificate-card-image" data-image-fallback src="assets/images/cert-sabah.jpg.jpeg" alt="">
+                  <span class="certificate-label">Entrepreneurship</span>
+                  <span class="certificate-title">Introduction to Entrepreneurship Certificate</span>
+                  <span class="certificate-issuer">SABAH.academy · Feb–May 2026</span>
+                  <span class="certificate-view-label">View certificate</span>
+                </button>
+              </article>
+            </div>
+          </section>
+
+          <div class="about-details">
+            <section class="detail-block">
+              <p class="section-label">01 / Tech &amp; Robotics</p>
+              <h2>Making ideas <em>work.</em></h2>
+              <p>As an IT student, I’m exploring programming and robotics, including C and Python, and learning how technology can solve practical problems.</p>
+            </section>
+            <section class="detail-block">
+              <p class="section-label">02 / Education</p>
+              <h2>Learning, <em>together.</em></h2>
+              <p>I teach English and IELTS online, helping learners build confidence and move toward their goals.</p>
+            </section>
+            <section class="detail-block">
+              <p class="section-label">03 / Brewlish Academy</p>
+              <h2>A community for <em>growth.</em></h2>
+              <p>As founder of Brewlish Academy, I bring my interest in language learning and entrepreneurship into one place.</p>
+            </section>
+          </div>
+        </article>
+      </div>
     </div>
   </main>
 
+  <div class="certificate-modal" id="certificate-modal" role="dialog" aria-modal="true" aria-labelledby="certificate-modal-title" aria-describedby="certificate-modal-issuer" hidden>
+    <section class="certificate-modal-panel" tabindex="-1">
+      <button class="modal-close certificate-modal-close" type="button" aria-label="Close certificate"><span aria-hidden="true">×</span> Close</button>
+      <div class="certificate-modal-copy">
+        <p class="section-label" id="certificate-modal-category"></p>
+        <h2 id="certificate-modal-title"></h2>
+        <p class="certificate-modal-issuer" id="certificate-modal-issuer"></p>
+        <img class="certificate-preview" id="certificate-preview" alt="">
+      </div>
+    </section>
+  </div>
+
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>SITE 1101 portfolio</p>
-      <a class="github-link" href="https://github.com/ubagirova0303-stack/ubagirova0303-stack.github.io" target="_blank" rel="noopener noreferrer">
+      <a class="github-link" href="https://github.com/ubagirova0303-stack/ubagirova0303-stack.github.io" target="_blank" rel="noopener noreferrer" aria-label="View this portfolio on GitHub">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
           <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
         </svg>

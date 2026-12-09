@@ -1,18 +1,20 @@
-# SITE 1101 Portfolio
+# Ulkar Baghirova — Portfolio
 
-A simple personal portfolio built with HTML, CSS, and JavaScript.
+A warm cream and burgundy editorial portfolio built with HTML, CSS, and JavaScript.
 
 ## Pages
 
-- `index.html` — home
-- `about.html` — short introduction
-- `projects.html` — project placeholders to replace with your own work
+- `index.html` — editorial homepage with an animated satin ribbon
+- `about.html` — biography, portrait placeholder, and first-year honors
+- `projects.html` — five project stories with interactive detail modals
 
 ## Folders
 
 - `css/` — shared stylesheet (`styles.css`)
-- `js/` — navigation script (`main.js`)
-- `assets/images/` — put photos and project images here
+- `js/` — mobile navigation and project modal interactions (`main.js`)
+- `assets/images/` — add final portrait, certificate, and project photos here
+
+The EV3 project’s YouTube button currently opens a YouTube search for the project. Replace its URL in `projects.html` and `js/main.js` when a direct demo link is available.
 
 ## Preview locally
 

@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects · Ubagirova</title>
-  <meta name="description" content="Projects page for the SITE 1101 portfolio.">
+  <title>Projects · Ulkar Baghirova</title>
+  <meta name="description" content="A look at Ulkar Baghirova's work across technology, education, and entrepreneurship.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -12,7 +15,7 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="logo" href="index.html">Ubagirova</a>
+      <a class="logo" href="index.html">Ulkar Baghirova</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
@@ -24,38 +27,267 @@
     </div>
   </header>
 
-  <main id="main">
-    <div class="wrap">
-      <p class="meta">Projects</p>
-      <h1>Work in progress.</h1>
-      <p class="lede">These cards are placeholders. Swap in your own titles, descriptions, and images from <code>assets/images/</code> as you finish assignments.</p>
+  <div class="project-progress" id="project-progress" role="progressbar" aria-label="Project journey progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <span></span>
+  </div>
 
-      <div class="section stack">
-        <article class="panel project">
-          <p class="meta">Project 01</p>
-          <h2>Portfolio website</h2>
-          <p>This site: a multi-page layout with shared styles, a navigation bar, and a footer link to the GitHub repository.</p>
-        </article>
+  <main id="main" class="projects-main">
+    <section class="projects-intro wrap" aria-labelledby="projects-title">
+      <p class="meta">Selected work · 2026</p>
+      <h1 id="projects-title">Ideas into <em>practice.</em></h1>
+      <p class="lede">Five projects from the places where technology, education, and new ideas meet. Scroll to walk through the stories, or choose a station.</p>
+    </section>
 
-        <article class="panel project">
-          <p class="meta">Project 02</p>
-          <h2>Course assignment</h2>
-          <p>Add a short description of your next SITE 1101 assignment here, plus a link or screenshot when it is ready.</p>
-        </article>
+    <section class="project-journey" id="project-journey" aria-label="Interactive project journey">
+      <div class="project-stage">
+        <div class="project-world" id="project-world">
+          <svg class="campus-silhouette" viewBox="0 0 5000 560" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 560V350h110V245h55V350h85V190h38v-52h25v52h38v160h90V280h80v-90h35v-55h28v55h34v90h80v280H0Zm950 0V320h95V205h38v-60h27v60h38v115h88V250h112v-90h40v-62h25v62h40v90h92v310H950Zm1000 0V345h115V230h55v-95h31v-72h28v72h31v95h67v115h123V210h60v-85h30v85h66v350h-606Zm1050 0V315h95V205h42v-62h27v62h42v110h76V185h48v-70h26v70h48v130h86v-85h90v-65h24v65h92v330h-696Zm1200 0V330h85V215h40v-75h28v75h40v115h90V265h96v-98h37v-65h25v65h37v98h90v295h-568Z"/>
+            <path d="M300 560V410h55v-78h24v-46h24v46h24v78h55v150Zm1410 0V410h70v-90h22v-52h24v52h22v90h70v150Zm1800 0V420h65v-95h22v-52h25v52h22v95h65v140Z" opacity=".55"/>
+          </svg>
 
-        <article class="panel project">
-          <p class="meta">Project 03</p>
-          <h2>Something you want to show</h2>
-          <p>Use this space for another page, script, or class exercise you are proud of.</p>
-        </article>
+          <div class="project-stop">
+            <article class="project-card is-active" data-project="portfolio">
+              <p class="project-index">01 / DIGITAL SPACE</p>
+              <div class="project-photo project-photo--portfolio" role="img" aria-label="Personal Portfolio Website, editorial project photograph">
+                <img class="photo-asset project-photo-image" data-image-fallback src="assets/images/proj-web.jpg.png" alt="">
+                <span class="project-photo-mark">U.</span>
+                <span class="project-photo-caption">Personal portfolio<br>digital lookbook</span>
+              </div>
+              <div class="project-card-copy">
+                <p class="section-label">Design &amp; development</p>
+                <h2>Personal Portfolio Website</h2>
+                <p>A high-fashion editorial lookbook built from scratch with HTML, CSS, and JavaScript.</p>
+                <span class="project-status">Completed</span>
+              </div>
+              <div class="project-specs" aria-label="Project specifications">
+                <div class="project-spec"><span>Code</span><span class="project-meter" role="meter" aria-label="Code" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95"><span style="--meter: 95%"></span></span><b>95%</b></div>
+                <div class="project-spec"><span>UI Design</span><span class="project-meter" role="meter" aria-label="UI Design" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92"><span style="--meter: 92%"></span></span><b>92%</b></div>
+                <div class="project-spec"><span>Micro-interactions</span><span class="project-meter" role="meter" aria-label="Micro-interactions" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span style="--meter: 88%"></span></span><b>88%</b></div>
+              </div>
+              <div class="project-card-actions">
+                <button class="project-trigger" type="button" aria-haspopup="dialog" aria-controls="project-modal" aria-label="Open project details: Personal Portfolio Website">Explore project <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-stop">
+            <article class="project-card" data-project="robot">
+              <p class="project-index">02 / ROBOTICS · SITE 1101</p>
+              <div class="project-photo project-photo--robot" role="img" aria-label="LEGO Mindstorms EV3 line-follower robot project photograph">
+                <img class="photo-asset project-photo-image" data-image-fallback src="assets/images/proj-lego.jpg.jpeg" alt="">
+                <span class="project-photo-mark">EV3</span>
+                <span class="project-photo-caption">Line-follower · SITE 1101</span>
+              </div>
+              <div class="project-card-copy">
+                <p class="section-label">Robotics engineering</p>
+                <h2>LEGO Mindstorms EV3 Line-Follower Robot</h2>
+                <p>A robotics engineering project programmed with MakeCode and JavaScript.</p>
+              </div>
+              <div class="project-specs" aria-label="Project specifications">
+                <div class="project-spec"><span>Robotics</span><span class="project-meter" role="meter" aria-label="Robotics" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span style="--meter: 90%"></span></span><b>90%</b></div>
+                <div class="project-spec"><span>Control Logic</span><span class="project-meter" role="meter" aria-label="Control Logic" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span style="--meter: 85%"></span></span><b>85%</b></div>
+                <div class="project-spec"><span>Testing</span><span class="project-meter" role="meter" aria-label="Testing" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span style="--meter: 88%"></span></span><b>88%</b></div>
+              </div>
+              <div class="project-card-actions">
+                <button class="project-trigger" type="button" aria-haspopup="dialog" aria-controls="project-modal" aria-label="Open project details: LEGO Mindstorms EV3 Line-Follower Robot">Explore project <span aria-hidden="true">↗</span></button>
+                <a class="project-video-link" href="https://youtu.be/EE0zZwpAt7c?si=x9VkOsiRwD6TOXrW" target="_blank" rel="noopener noreferrer">Watch Demo on YouTube <span aria-hidden="true">▶</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-stop">
+            <article class="project-card" data-project="ai-workshop">
+              <p class="project-index">03 / COMMUNITY &amp; EDUCATION</p>
+              <div class="project-photo project-photo--workshop" role="img" aria-label="Hour of AI coding workshop project photograph">
+                <img class="photo-asset project-photo-image" data-image-fallback src="assets/images/proj-ai.jpg.jpeg" alt="">
+                <span class="project-photo-mark">HOUR<br>OF AI</span>
+                <span class="project-photo-caption">School No. 254 · Baku</span>
+              </div>
+              <div class="project-card-copy">
+                <p class="section-label">Team Lead · Community learning</p>
+                <h2>Hour of AI Coding Workshop</h2>
+                <p>Led a team teaching game programming fundamentals to school students in Baku at School No. 254.</p>
+              </div>
+              <div class="project-specs" aria-label="Project specifications">
+                <div class="project-spec"><span>Leadership</span><span class="project-meter" role="meter" aria-label="Leadership" aria-valuemin="0" aria-valuemax="100" aria-valuenow="94"><span style="--meter: 94%"></span></span><b>94%</b></div>
+                <div class="project-spec"><span>Teaching</span><span class="project-meter" role="meter" aria-label="Teaching" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92"><span style="--meter: 92%"></span></span><b>92%</b></div>
+                <div class="project-spec"><span>Coding</span><span class="project-meter" role="meter" aria-label="Coding" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span style="--meter: 85%"></span></span><b>85%</b></div>
+              </div>
+              <div class="project-card-actions">
+                <button class="project-trigger" type="button" aria-haspopup="dialog" aria-controls="project-modal" aria-label="Open project details: Hour of AI Coding Workshop">Explore project <span aria-hidden="true">↗</span></button>
+                <a class="project-video-link" href="https://youtu.be/FXkm2_uPaKo?si=hyS4rvdyDLDgiNHP" target="_blank" rel="noopener noreferrer">Watch Demo on YouTube <span aria-hidden="true">▶</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-stop">
+            <article class="project-card" data-project="logic-gates">
+              <p class="project-index">04 / HARDWARE ENGINEERING</p>
+              <div class="project-photo project-photo--logic" role="img" aria-label="Transistor digital logic gates project photograph">
+                <img class="photo-asset project-photo-image" data-image-fallback src="assets/images/proj-gates.jpg.jpeg" alt="">
+                <span class="project-photo-mark">0 / 1</span>
+                <span class="project-photo-caption">Breadboard · transistor logic</span>
+              </div>
+              <div class="project-card-copy">
+                <p class="section-label">Engineering · Lab work</p>
+                <h2>Transistor Digital Logic Gates</h2>
+                <p>Built NOT, AND, and OR logic gates with transistors on a breadboard.</p>
+              </div>
+              <div class="project-specs" aria-label="Project specifications">
+                <div class="project-spec"><span>Circuitry</span><span class="project-meter" role="meter" aria-label="Circuitry" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span style="--meter: 88%"></span></span><b>88%</b></div>
+                <div class="project-spec"><span>Hardware</span><span class="project-meter" role="meter" aria-label="Hardware" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span style="--meter: 90%"></span></span><b>90%</b></div>
+                <div class="project-spec"><span>Analysis</span><span class="project-meter" role="meter" aria-label="Analysis" aria-valuemin="0" aria-valuemax="100" aria-valuenow="86"><span style="--meter: 86%"></span></span><b>86%</b></div>
+              </div>
+              <div class="project-card-actions">
+                <button class="project-trigger" type="button" aria-haspopup="dialog" aria-controls="project-modal" aria-label="Open project details: Transistor Digital Logic Gates">Explore project <span aria-hidden="true">↗</span></button>
+                <a class="project-video-link" href="https://youtu.be/WnPWNn1G3Nw?si=_2ZxJlCvUWVnnT9Q" target="_blank" rel="noopener noreferrer">Watch Demo on YouTube <span aria-hidden="true">▶</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-stop">
+            <article class="project-card" data-project="brewlish">
+              <p class="project-index">05 / ENTREPRENEURSHIP</p>
+              <div class="project-photo project-photo--brewlish" role="img" aria-label="Brewlish Academy project photograph">
+                <img class="photo-asset project-photo-image" data-image-fallback src="assets/images/proj-brewlish.jpg.jpeg" alt="">
+                <span class="project-photo-mark">B.</span>
+                <span class="project-photo-caption">English &amp; IELTS learning community</span>
+              </div>
+              <div class="project-card-copy">
+                <p class="section-label">Founder · Education</p>
+                <h2>Brewlish Academy</h2>
+                <p>Founded an online English and IELTS educational academy and learning community.</p>
+              </div>
+              <div class="project-specs" aria-label="Project specifications">
+                <div class="project-spec"><span>Strategy</span><span class="project-meter" role="meter" aria-label="Strategy" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95"><span style="--meter: 95%"></span></span><b>95%</b></div>
+                <div class="project-spec"><span>Curriculum</span><span class="project-meter" role="meter" aria-label="Curriculum" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92"><span style="--meter: 92%"></span></span><b>92%</b></div>
+                <div class="project-spec"><span>Growth</span><span class="project-meter" role="meter" aria-label="Growth" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span style="--meter: 90%"></span></span><b>90%</b></div>
+              </div>
+              <div class="project-card-actions">
+                <button class="project-trigger" type="button" aria-haspopup="dialog" aria-controls="project-modal" aria-label="Open project details: Brewlish Academy">Explore project <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="walker" id="project-walker" aria-label="Ulkar walking through the project journey">
+          <svg class="walker-avatar" viewBox="0 0 120 210" role="img" aria-labelledby="walker-avatar-title">
+            <title id="walker-avatar-title">Ulkar with long wavy dark hair, tortoiseshell glasses, a white shirt, black tie, tailored trousers, loafers, and a cream portfolio</title>
+            <g class="walker-leg walker-leg--back">
+              <path d="M52 133 47 166 37 194" fill="none" stroke="url(#walker-trousers)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M25 201q1-6 10-7h9q2 0 1 4l-7 6H27q-3 0-2-3Z" fill="#211b19"/>
+              <path d="M26 202h17" stroke="#a98968" stroke-width="1.5" stroke-linecap="round"/>
+            </g>
+            <g class="walker-leg walker-leg--front">
+              <path d="M69 133 73 166 84 194" fill="none" stroke="url(#walker-trousers)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M76 199q2-5 9-5h11q5 1 5 5l-3 4H79q-4 0-3-4Z" fill="#211b19"/>
+              <path d="M78 201h21" stroke="#a98968" stroke-width="1.5" stroke-linecap="round"/>
+            </g>
+            <defs>
+              <linearGradient id="walker-hair" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#171313"/>
+                <stop offset=".48" stop-color="#34231f"/>
+                <stop offset="1" stop-color="#171313"/>
+              </linearGradient>
+              <linearGradient id="walker-trousers" x1="0" x2="1">
+                <stop stop-color="#292629"/>
+                <stop offset=".52" stop-color="#171619"/>
+                <stop offset="1" stop-color="#302a2b"/>
+              </linearGradient>
+              <linearGradient id="walker-tortoiseshell" x1="0" x2="1" y1="0" y2="1">
+                <stop stop-color="#281914"/>
+                <stop offset=".48" stop-color="#8a5939"/>
+                <stop offset="1" stop-color="#342019"/>
+              </linearGradient>
+              <linearGradient id="walker-portfolio" x1="0" x2="1" y1="0" y2="1">
+                <stop stop-color="#fffdf7"/>
+                <stop offset="1" stop-color="#dfd0b8"/>
+              </linearGradient>
+            </defs>
+            <path d="M41 77C32 67 28 54 33 43 27 30 30 15 41 7 52-1 72 1 84 10 96 20 96 36 89 49 96 63 91 76 87 86 96 98 94 111 86 122 91 132 85 144 77 149L69 143 50 144 40 151C30 146 25 135 32 124 24 114 26 101 33 91 27 84 31 76 41 69Z" fill="url(#walker-hair)"/>
+            <path d="M37 68C31 81 39 88 32 99 27 109 33 117 31 127m53-56c8 11 0 20 7 30 6 9 0 17 1 27" fill="none" stroke="#634437" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M42 128 79 128 83 144 74 153 46 151 37 143Z" fill="#201d20"/>
+            <path d="m50 138-5 29m24-29 5 29" fill="none" stroke="#464044" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M43 79 34 87 28 106l8 18 11-4-5-13 9-15m28-13 10 8 7 19-9 16-11-4 5-13-9-13" fill="#f7f5ef" stroke="#d6d0c7" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M43 78 61 91 78 78 83 86 71 101 61 94 50 101 38 86Z" fill="#fffdf8" stroke="#d6d0c7" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="m61 94-8 9 8 34 9-34Z" fill="#171619"/>
+            <path d="M44 128q17 7 35 0l1 8q-18 7-37 0Z" fill="#282529"/>
+            <path d="M43 53C38 64 40 72 44 79 38 87 40 94 44 101 40 108 42 116 47 121l5-5c-4-7-2-12 1-18-4-6-2-12 1-17-5-7-3-15-3-24Z" fill="url(#walker-hair)"/>
+            <path d="M78 53C83 64 82 72 78 79 84 87 82 94 78 101 82 108 80 116 75 121l-5-5c4-7 2-12-1-18 4-6 2-12-1-17 5-7 3-15 3-24Z" fill="url(#walker-hair)"/>
+            <path d="M44 71c-1 8 3 12 1 19m32-19c1 8-3 12-1 19" fill="none" stroke="#76503d" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M32 117 28 127" stroke="#bd896c" stroke-width="8" stroke-linecap="round"/>
+            <path d="M28 121 12 116 5 148 28 154 35 125Z" fill="url(#walker-portfolio)" stroke="#8c7458" stroke-width="2"/>
+            <path d="m12 126 15 4m-16 4 15 4m-17 4 11 3" stroke="#b6a387" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M72 120 83 115" stroke="#bd896c" stroke-width="7" stroke-linecap="round"/>
+            <path d="M54 68v17q7 6 14 0V67Z" fill="#bb8264"/>
+            <path d="M42 30C42 16 51 9 62 10c13 1 20 10 19 24l-2 27c-1 13-9 22-18 22S44 75 42 62Z" fill="#d2a080"/>
+            <path d="M40 25C44 9 55 3 68 6c13 2 21 13 18 28l-3 19-7 10-1-32C69 28 64 18 61 12 56 21 50 27 42 31l2 31-5-7-5-9 6-7Z" fill="url(#walker-hair)"/>
+            <path d="M41 31C47 24 56 16 61 8m4 2c4 7 10 14 17 19" fill="none" stroke="#76503d" stroke-width="2" stroke-linecap="round"/>
+            <path d="M45 42q5-4 10-1m11 0q5-3 10 1" fill="none" stroke="#49312a" stroke-width="2" stroke-linecap="round"/>
+            <path d="m43 47-3-2m3 5-4-1m38-2 3-2m-3 5 4-1" fill="none" stroke="#34231f" stroke-width="1.1" stroke-linecap="round"/>
+            <rect x="41" y="46" width="19" height="14" rx="3" fill="rgba(255,255,255,.08)" stroke="url(#walker-tortoiseshell)" stroke-width="3"/>
+            <rect x="64" y="46" width="19" height="14" rx="3" fill="rgba(255,255,255,.08)" stroke="url(#walker-tortoiseshell)" stroke-width="3"/>
+            <path d="M60 51h4m-22-2h-4m45 0h4" stroke="#38251f" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M47 52q4-3 8 0m13 0q4-3 8 0" fill="none" stroke="#34231f" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="52" cy="54" r="1.6" fill="#211b19"/><circle cx="74" cy="54" r="1.6" fill="#211b19"/>
+            <path d="m61 54-2 10q2 2 4 0" fill="none" stroke="#a96f58" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M57 70q4-2 8 0" fill="none" stroke="#9e5e5a" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M55 72q6 4 12 0" fill="none" stroke="#f0c1a8" stroke-width="1" stroke-linecap="round"/>
+          </svg>
+          <svg class="walker-robot" viewBox="0 0 92 56" aria-hidden="true">
+            <circle class="walker-robot-wheel" cx="21" cy="44" r="10" fill="#211b19"/><circle cx="21" cy="44" r="4" fill="#d9c9ad"/>
+            <circle class="walker-robot-wheel" cx="71" cy="44" r="10" fill="#211b19"/><circle cx="71" cy="44" r="4" fill="#d9c9ad"/>
+            <path d="M10 19h72v22H10z" fill="#f6f4ef" stroke="#3B0D11" stroke-width="3" rx="4"/>
+            <rect x="29" y="5" width="34" height="30" rx="4" fill="#3B0D11" stroke="#d9c9ad" stroke-width="2"/>
+            <rect x="36" y="11" width="20" height="12" rx="2" fill="#d9c9ad"/>
+            <text x="46" y="32" fill="#f6f4ef" font-size="7" text-anchor="middle" font-family="sans-serif" font-weight="700">EV3</text>
+          </svg>
+          <span class="walker-status" id="walker-status" aria-live="polite">01 • Portfolio Site</span>
+        </div>
+
+        <nav class="ground-road" aria-label="Project milestones">
+          <button class="road-marker is-active" type="button" data-station="0" aria-label="Go to project 01, Portfolio Site" aria-current="step"><span>01</span></button>
+          <button class="road-marker" type="button" data-station="1" aria-label="Go to project 02, LEGO EV3 Robot"><span>02</span></button>
+          <button class="road-marker" type="button" data-station="2" aria-label="Go to project 03, Hour of AI"><span>03</span></button>
+          <button class="road-marker" type="button" data-station="3" aria-label="Go to project 04, Logic Gates Lab"><span>04</span></button>
+          <button class="road-marker" type="button" data-station="4" aria-label="Go to project 05, Brewlish Academy"><span>05</span></button>
+        </nav>
+
+        <p class="scroll-hint">SCROLL DOWN OR USE ← → TO WALK <span aria-hidden="true">•</span> CLICK ANY CARD TO ZOOM <span aria-hidden="true">↓</span></p>
       </div>
-    </div>
+    </section>
   </main>
+
+  <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-story" hidden>
+    <section class="project-modal-panel" tabindex="-1">
+      <button class="modal-close" type="button"><span aria-hidden="true">×</span> Close</button>
+      <div class="modal-layout">
+        <div class="modal-media">
+          <div class="modal-photo-placeholder" id="modal-photo" role="img" aria-label="Project photo">
+            <img class="photo-asset modal-project-image" id="modal-photo-image" alt="">
+            <span class="modal-photo-mark" id="modal-photo-mark">01</span>
+            <span class="modal-photo-caption">Project photograph</span>
+          </div>
+          <div class="modal-video-embed" id="modal-video-embed" hidden>
+            <iframe id="modal-video-frame" title="Project video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="modal-copy">
+          <p class="section-label" id="modal-category"></p>
+          <h2 id="modal-title"></h2>
+          <p class="modal-story" id="modal-story"></p>
+          <p class="modal-role"><span>Role</span><span id="modal-role"></span></p>
+          <div class="modal-tags" id="modal-tags" aria-label="Tools and skills"></div>
+          <a class="button button-primary modal-video-link" id="modal-video-link" href="https://www.youtube.com/results?search_query=LEGO+Mindstorms+EV3+Line-Follower+Robot+SITE+1101" target="_blank" rel="noopener noreferrer" hidden>Watch Demo on YouTube <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>SITE 1101 portfolio</p>
-      <a class="github-link" href="https://github.com/ubagirova0303-stack/ubagirova0303-stack.github.io" target="_blank" rel="noopener noreferrer">
+      <a class="github-link" href="https://github.com/ubagirova0303-stack/ubagirova0303-stack.github.io" target="_blank" rel="noopener noreferrer" aria-label="View this portfolio on GitHub">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
           <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
         </svg>

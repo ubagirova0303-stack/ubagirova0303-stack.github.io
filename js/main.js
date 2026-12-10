@@ -28,6 +28,32 @@ function watchPhotoAsset(image) {
 
 document.querySelectorAll(".photo-asset[data-image-fallback]").forEach(watchPhotoAsset);
 
+const mainContent = document.querySelector("main");
+const supportsNativeViewTransitions = Boolean(
+  window.CSS &&
+  CSS.supports("view-transition-name: main-nav") &&
+  typeof document.startViewTransition === "function"
+);
+
+function fadeMainWithoutViewTransitions() {
+  if (supportsNativeViewTransitions || !mainContent) {
+    return;
+  }
+
+  mainContent.classList.remove("main-fallback-fade");
+  void mainContent.offsetWidth;
+  mainContent.classList.add("main-fallback-fade");
+}
+
+document.addEventListener("DOMContentLoaded", fadeMainWithoutViewTransitions, { once: true });
+window.addEventListener("pageshow", (event) => {
+  const navigationEntry = performance.getEntriesByType("navigation")[0];
+
+  if (event.persisted || (navigationEntry && navigationEntry.type === "back_forward")) {
+    fadeMainWithoutViewTransitions();
+  }
+});
+
 const toggle = document.querySelector(".nav-toggle");
 const nav = document.querySelector("#site-nav");
 

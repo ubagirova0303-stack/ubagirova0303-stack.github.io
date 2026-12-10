@@ -1,3 +1,7 @@
+@view-transition {
+  navigation: auto;
+}
+
 :root {
   --bg: #F6F4EF;
   --surface: #fffdf9;
@@ -20,6 +24,7 @@
 }
 
 html {
+  background: var(--bg);
   scroll-behavior: smooth;
 }
 
@@ -121,6 +126,7 @@ em {
   top: 0;
   background: var(--header);
   color: var(--bg);
+  view-transition-name: main-nav;
 }
 
 .header-inner {
@@ -155,6 +161,8 @@ em {
 }
 
 .site-nav a {
+  position: relative;
+  display: inline-block;
   color: rgba(246, 244, 239, 0.78);
   font-size: 0.68rem;
   font-weight: 600;
@@ -163,10 +171,23 @@ em {
   text-transform: uppercase;
 }
 
-.site-nav a[aria-current="page"] {
-  text-decoration: underline;
-  text-decoration-color: rgba(246, 244, 239, 0.75);
-  text-underline-offset: 0.5rem;
+.site-nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: -0.5rem;
+  left: 0;
+  height: 1px;
+  background: rgba(246, 244, 239, 0.8);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.site-nav a:hover::after,
+.site-nav a:focus-visible::after,
+.site-nav a[aria-current="page"]::after {
+  transform: scaleX(1);
 }
 
 .nav-toggle {
@@ -183,6 +204,112 @@ em {
 
 main {
   flex: 1;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  mix-blend-mode: normal;
+  animation-duration: 0.55s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+::view-transition-old(root) {
+  animation-name: root-cross-dissolve-out;
+}
+
+::view-transition-new(root) {
+  animation-name: root-cross-dissolve-in;
+}
+
+@keyframes root-cross-dissolve-out {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+}
+
+@keyframes root-cross-dissolve-in {
+  from {
+    opacity: 0;
+    transform: scale(1.015);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+::view-transition-group(main-nav) {
+  animation-duration: 0s;
+}
+
+::view-transition-old(main-nav) {
+  animation: none;
+  opacity: 0;
+}
+
+::view-transition-new(main-nav) {
+  animation: none;
+  opacity: 1;
+}
+
+main.main-fallback-fade {
+  animation: main-fallback-fade 400ms ease-out both;
+}
+
+@keyframes main-fallback-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.next-page-wrap {
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+}
+
+.next-page-link {
+  display: flex;
+  min-height: 5.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--accent);
+  font-size: clamp(0.76rem, 1.5vw, 0.92rem);
+  font-weight: 700;
+  letter-spacing: 0.045em;
+  text-decoration: none;
+  transition: background 220ms ease, color 220ms ease, border-color 220ms ease;
+}
+
+.next-page-link:hover,
+.next-page-link:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.next-page-arrow {
+  flex: 0 0 auto;
+  font-size: 1.35rem;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.next-page-link:hover .next-page-arrow,
+.next-page-link:focus-visible .next-page-arrow {
+  transform: translateX(5px);
 }
 
 .meta,
@@ -2229,4 +2356,5 @@ body.modal-open {
     translate: 0 0;
     transition: none;
   }
+
 }

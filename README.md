@@ -1,29 +1,29 @@
-# Ulkar Baghirova — Portfolio
+# Ulkar Baghirova – Personal Portfolio
 
-A warm cream and burgundy editorial portfolio built with HTML, CSS, and JavaScript.
+Hi! I'm Ulkar Baghirova, a student at ADA University. This is my personal portfolio website, created for my SITE 1101 course.
 
-## Pages
+The website is a place where I introduce myself, share a little about my background, and show some of the projects I've worked on.
 
-- `index.html` — editorial homepage with an animated satin ribbon
-- `about.html` — biography, portrait placeholder, and first-year honors
-- `projects.html` — five project stories with interactive detail modals
+## What's on the website?
 
-## Folders
+- **Home:** A short introduction about me and my interests.
+- **About Me:** More about my education, skills, achievements, and certificates.
+- **Projects:** A collection of five projects, including my portfolio, robotics, coding workshop, digital logic gates, and Brewlish Academy.
 
-- `css/` — shared stylesheet (`styles.css`)
-- `js/` — mobile navigation and project modal interactions (`main.js`)
-- `assets/images/` — add final portrait, certificate, and project photos here
+## Built With
 
-The EV3 project’s YouTube button currently opens a YouTube search for the project. Replace its URL in `projects.html` and `js/main.js` when a direct demo link is available.
+- HTML
+- CSS
+- JavaScript
 
-## Preview locally
+I also used GitHub to manage my code and GitHub Pages to publish the website.
 
-Open `index.html` in a browser, or start a local server from this folder:
+## Links
 
-```bash
-python -m http.server 5500
-```
+- **Live Website:** https://ubaghirova0303-stack.github.io/
+- **GitHub Repository:** https://github.com/ubaghirova0303-stack/ubaghirova0303-stack.github.io
 
-Then visit `http://localhost:5500`.
+---
 
-The footer GitHub icon links to the repository: https://github.com/ubagirova0303-stack/ubagirova0303-stack.github.io
+Created by **Ulkar Baghirova**  
+SITE 1101 – ADA University
